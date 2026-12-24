@@ -1,16 +1,27 @@
-## Hi there 👋
+# Howdy, I'm NinjaEcho73 🧪
 
-<!--
-**NinjaEcho73/NinjaEcho73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer · Experimenting with local LLMs
 
-Here are some ideas to get you started:
+> Probably reading docs. | Open-source maintainer · Python & SQL · learning Dutch & Croatian
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Python, Go & Rust, PHP, Python & pandas, Julia, Zig, Bash, JavaScript & React
+
+### When I'm not coding
+
+- Enjoys photography
+- Weekends are for side projects and long walks
+
+### About me
+
+- 🌱 Learning Portuguese and Japanese
+- 🎯 Interested in Python and side projects
+
+### Fun fact
+
+- ⚡ I keep a notebook of error messages.
+
+### Spoken languages
+
+- Conversational Croatian
+
+_Always happy to talk shop._
